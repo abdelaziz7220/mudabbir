@@ -1,0 +1,33 @@
+.acc-summary {
+  grid-column: 1/13;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto repeat(3, 1fr);
+  gap: 1rem;
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading btn btn btn btn"
+    "card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1"
+    "card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2"
+    "card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3";
+}
+.acc-summary .card {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.acc-summary .card .text {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.acc-summary .card .text .type {
+  font-weight: 500;
+}
+.acc-summary .card .text .info {
+  font-weight: 600;
+}
+.acc-summary .card .balance {
+  font-weight: 500;
+  text-align: left;
+}

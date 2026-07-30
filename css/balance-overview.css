@@ -1,0 +1,94 @@
+.balance-overview {
+  grid-column: 1/13;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(6, auto);
+  gap: 1em;
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading btn btn btn btn"
+    "overall overall overall overall overall overall overall overall overall overall overall overall"
+    "card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1"
+    "card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2"
+    "card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3"
+    "card4 card4 card4 card4 card4 card4 card4 card4 card4 card4 card4 card4";
+}
+.balance-overview .overall {
+  background-color: var(--theme-bg-color);
+  border: 1px solid var(--theme-txt-color);
+  border-radius: 1rem;
+  grid-area: overall;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(2, auto);
+  row-gap: 0.5rem;
+  grid-template-areas:
+    "overall-budget overall-budget overall-budget overall-budget overall-budget overall-budget overall-budget overall-budget remaining-budget remaining-budget remaining-budget remaining-budget"
+    "used-budget used-budget used-budget used-budget used-budget used-budget used-budget used-budget used-budget used-budget used-budget used-budget";
+}
+.balance-overview .overall .overall-budget {
+  grid-area: overall-budget;
+}
+.balance-overview .overall .remaining-budget {
+  grid-area: remaining-budget;
+  justify-self: end;
+}
+.balance-overview .overall .overall-budget,
+.balance-overview .overall .remaining-budget {
+  display: flex;
+  flex-direction: column;
+}
+.balance-overview .overall .overall-budget .label,
+.balance-overview .overall .remaining-budget .label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.balance-overview .overall .overall-budget .label {
+  color: var(--theme-txt-color);
+}
+.balance-overview .overall .overall-budget .balance,
+.balance-overview .overall .remaining-budget .balance {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.balance-overview .overall .used-budget {
+  grid-area: used-budget;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.balance-overview .card {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(2, auto);
+  grid-template-areas:
+    "budget budget budget budget budget budget budget budget used-budget used-budget used-budget used-budget"
+    "progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar progress-bar";
+  align-items: center;
+  gap: 1rem;
+}
+.balance-overview .card .budget {
+  grid-area: budget;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.balance-overview .card .budget .text {
+  display: flex;
+  flex-direction: column;
+}
+.balance-overview .card .budget .text .balance {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.balance-overview .card .used-budget {
+  grid-area: used-budget;
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+}
+.balance-overview .card .used-budget .balance {
+  font-weight: 500;
+}
+.balance-overview .card .progress-bar {
+  grid-area: progress-bar;
+}

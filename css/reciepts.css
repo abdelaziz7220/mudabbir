@@ -1,0 +1,47 @@
+.reciepts {
+  grid-column: 1/13;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(4, auto);
+  gap: 1rem;
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading btn btn btn btn"
+    "total total total total total total total total total total total total"
+    "card1 card1 card1 card1 card1 card1 card2 card2 card2 card2 card2 card2"
+    "card3 card3 card3 card3 card3 card3 card4 card4 card4 card4 card4 card4";
+}
+.reciepts .balance {
+  font-weight: 700;
+}
+.reciepts .total {
+  grid-area: total;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.reciepts .total .balance {
+  font-size: 1.75rem;
+}
+.reciepts .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+}
+.reciepts .card .balance {
+  font-size: 1rem;
+}
+.reciepts .card .due-date {
+  color: var(--due-color);
+  font-weight: 500;
+}
+.due-date.due-red {
+  --due-color: var(--theme-txt-color);
+}
+.due-date.due-orange {
+  --due-color: var(--theme-txt-color);
+}
+.due-date.due-green {
+  --due-color: var(--theme-txt-color);
+}

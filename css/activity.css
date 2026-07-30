@@ -1,0 +1,57 @@
+.activity {
+  grid-column: 1/13;
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  grid-template-rows: repeat(4, auto);
+}
+.activity .activities {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem 0;
+}
+.activity .activities .info {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.activity .activities .info:first-child {
+  background-color: var(--theme-bg-color);
+  border-left: 4px solid var(--theme-txt-color);
+}
+.activity .activities .info:last-child {
+  background-color: var(--theme-bg-color);
+  border-left: 4px solid var(--theme-txt-color);
+}
+.activity .activities .info .content {
+  display: flex;
+  flex-wrap: wrap;
+  flex-grow: 1;
+}
+.activity .activities .info .content h3 {
+  flex-grow: 1;
+}
+.activity .activities .info .content p {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+.activity .activities .info .content .label {
+  width: auto;
+  flex-grow: 1;
+}
+.activity .activities .info .content .tag {
+  order: 1;
+}
+.activity .activities .info .icon {
+  flex-shrink: 0;
+  background-color: var(--transparent-white-50);
+}
+.activity hr {
+  border: 1px solid var(--light-gray);
+  justify-self: stretch;
+}
+.activity .btn {
+  text-align: center;
+}

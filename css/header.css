@@ -1,0 +1,100 @@
+.header {
+  grid-column: 1/13;
+  display: grid;
+  gap: 1rem;
+  align-items: center;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading heading heading heading heading"
+    "actions actions actions actions actions actions actions actions actions actions avatar avatar";
+}
+.header .heading {
+  grid-area: heading;
+}
+.header .heading .icon {
+  width: 45px;
+}
+.header .heading .tag {
+  background-color: var(--theme-bg-color);
+  border-radius: 1rem;
+  padding: 0.5rem 1rem;
+}
+.header .heading .tag .circle {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--theme-txt-color);
+  margin-left: 0.25rem;
+  animation-name: flashing;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in-out;
+}
+@keyframes flashing {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+.header .actions {
+  grid-area: actions;
+  display: flex;
+  gap: 0.5rem;
+}
+.header .actions .action-btn {
+  width: 35px;
+  padding: 0.5rem;
+  position: relative;
+}
+.header .actions .action-btn:last-child::after {
+  content: "2";
+  width: 15px;
+  height: 15px;
+  background-color: var(--danger-red);
+  color: var(--white);
+  font-size: 0.75em;
+  font-weight: 600;
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(50%, -50%);
+  border-radius: 50%;
+}
+.header .avatar {
+  grid-area: avatar;
+  width: 65px;
+  padding: 0.5rem 1rem;
+  justify-self: end;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 0 0.5rem;
+}
+.header .avatar .acc-image img {
+  border-radius: 50%;
+  width: calc(50px - 0.5rem);
+}
+.header .avatar .acc-info {
+  display: none;
+}
+.header .avatar .acc-info h2 {
+  font-size: 1rem;
+}
+.header .action-btn {
+  background-color: var(--white);
+  border: 1px solid var(--light-gray);
+  box-shadow: 0 0 5px var(--light-gray);
+  border-radius: 0.75rem;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+}
+.header .action-btn:hover {
+  background-color: var(--semi-white);
+}

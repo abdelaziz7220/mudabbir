@@ -1,0 +1,55 @@
+.side-bar {
+  display: none;
+  position: sticky;
+  top: 0;
+  right: 0;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1rem;
+  background-color: var(--white);
+  height: 100vh;
+  padding: 1rem;
+  overflow-y: auto;
+  transition: width 0.3s ease;
+}
+.side-bar > ul li {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  cursor: pointer;
+  transition-duration: 0.2s;
+  transition-timing-function: ease-in-out;
+}
+.side-bar > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.side-bar ul.sections li {
+  padding: 0.5em 1rem;
+  border-radius: 1em;
+  transition-property: background-color;
+}
+.side-bar ul.sections li.active {
+  background-color: var(--theme-bg-color);
+  color: var(--theme-txt-color);
+  border-color: var(--theme-txt-color);
+}
+.side-bar ul.sections li.active .label {
+  color: inherit;
+}
+.side-bar ul.sections li:not(.active):hover {
+  background-color: var(--theme-bg-color);
+}
+.side-bar ul.sections li .label {
+  font-size: 1em;
+  font-weight: 600;
+}
+.side-bar ul.quick-actions li {
+  opacity: 0.8;
+  transition-property: opacity, transform;
+}
+.side-bar ul.quick-actions li:hover {
+  opacity: 1;
+  transform: translateX(-5px);
+}

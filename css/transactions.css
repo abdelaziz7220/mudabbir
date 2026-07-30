@@ -1,0 +1,73 @@
+.transactions {
+  grid-column: 1/13;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 1fr auto;
+  gap: 1rem;
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading btn btn btn btn"
+    "table table table table table table table table table table table table";
+}
+.transactions .table {
+  overflow-x: auto;
+  grid-area: table;
+}
+.transactions table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+}
+.transactions table th,
+.transactions table td {
+  font-size: 0.8rem;
+  padding: 1.5rem;
+  font-weight: 500;
+}
+.transactions table thead tr,
+.transactions table tbody tr {
+  border-bottom: 1px solid var(--light-gray);
+}
+.transactions table tbody tr:last-child {
+  border: none;
+}
+.transactions table tbody tr:last-child td {
+  padding-bottom: 0;
+}
+.transactions table tbody tr td:not(:first-child) {
+  text-align: center;
+}
+.transactions table tbody tr td:first-child {
+  padding-right: 0;
+}
+.transactions table tbody tr td:first-child > div {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.transactions table tbody tr td:first-child .image {
+  width: 50px;
+}
+.transactions table tbody tr td:first-child .image img {
+  border-radius: 50%;
+}
+.transactions table tbody tr td:first-child .text h3 {
+  font-size: 1rem;
+}
+.transactions table tbody tr td:nth-child(2) > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.transactions table tbody tr td:nth-child(2) img {
+  width: 15px;
+}
+.transactions table tbody tr td:nth-child(2) > div,
+.transactions table tbody tr td:nth-child(4) > div {
+  width: fit-content;
+  background-color: var(--theme-bg-color);
+  color: var(--theme-txt-color);
+  padding: 0.25rem 1rem;
+  border-radius: 1rem;
+  margin: 0 auto;
+}

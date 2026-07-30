@@ -1,0 +1,200 @@
+/* Small Screens */
+@media screen and (min-width: 576px) {
+  .container {
+    width: calc(576px - 2rem);
+  }
+}
+/* Medium Screens */
+@media screen and (min-width: 768px) {
+  :root {
+    font-size: 14px;
+  }
+  .container {
+    width: calc(768px - (68px + 4rem));
+  }
+  .header {
+    grid-template-areas: "heading heading heading heading heading heading heading heading heading heading actions avatar";
+  }
+  .header .heading .icon {
+    width: 50px;
+  }
+  .header .avatar {
+    width: max-content;
+  }
+  .header .avatar .acc-info {
+    display: block;
+  }
+  .insights {
+    grid-template-rows: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .insights .card {
+    flex-direction: column;
+  }
+  .insights .card .balance {
+    font-size: 1.5rem;
+  }
+  .insights .card .percent {
+    order: 1;
+  }
+  .activity {
+    grid-column: 1/7;
+  }
+  .reciepts {
+    grid-column: 1/7;
+  }
+  .income-expenses {
+    grid-row: 3/4;
+    grid-column: 7/13;
+    height: auto;
+  }
+  .balance-overview {
+    grid-column: 1/13;
+  }
+  .balance-overview .card .budget .text .balance {
+    font-size: 1.2rem;
+  }
+  .acc-summary {
+    grid-row: 5/6;
+    grid-column: 7/13;
+  }
+  .acc-summary .card .balance {
+    width: 100%;
+  }
+  .side-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .side-bar .heading .icon {
+    width: 50px;
+    margin-left: 0;
+  }
+  .side-bar .heading .text,
+  .side-bar .label {
+    display: none;
+  }
+}
+/* Large Screens */
+@media screen and (min-width: 992px) {
+  :root {
+    font-size: 16px;
+  }
+  .container {
+    width: calc(992px - (68px + 4rem));
+  }
+  .header .heading .icon {
+    width: 60px;
+  }
+  .insights .card {
+    flex-direction: row;
+  }
+  .insights .card .balance {
+    font-size: 2rem;
+  }
+  .insights .card .percent {
+    order: 0;
+  }
+  .balance-overview {
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas:
+      "heading heading heading heading heading heading heading heading btn btn btn btn"
+      "overall overall overall overall overall overall overall overall overall overall overall overall"
+      "card1 card1 card1 card1 card1 card1 card2 card2 card2 card2 card2 card2"
+      "card3 card3 card3 card3 card3 card3 card4 card4 card4 card4 card4 card4";
+  }
+  .pay-methods {
+    grid-template-areas:
+      "heading heading heading heading heading heading heading heading btn btn btn btn"
+      "card1 card1 card1 card1 card1 card1 card2 card2 card2 card2 card2 card2"
+      "card3 card3 card3 card3 card3 card3 . . . . . .";
+  }
+  .pay-methods .credit-card .front .card-num {
+    font-size: 1.2rem;
+  }
+}
+/* XLarge Screens */
+@media screen and (min-width: 1200px) {
+  .container {
+    width: calc(1200px - (68px + 4rem));
+  }
+  .activity .activities .info .content .label {
+    width: 100%;
+    flex-grow: 0;
+  }
+  .activity .activities .info .content .tag {
+    order: 0;
+  }
+  .balance-overview {
+    grid-column: 1/7;
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas:
+      "heading heading heading heading heading heading heading heading btn btn btn btn"
+      "overall overall overall overall overall overall overall overall overall overall overall overall"
+      "card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1"
+      "card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2"
+      "card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3"
+      "card4 card4 card4 card4 card4 card4 card4 card4 card4 card4 card4 card4";
+  }
+  .acc-summary .card .balance {
+    width: auto;
+  }
+  .pay-methods {
+    grid-column: 7/13;
+    grid-template-areas:
+      "heading heading heading heading heading heading heading heading btn btn btn btn"
+      "card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1 card1"
+      "card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2 card2"
+      "card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3 card3";
+  }
+  .pay-methods .credit-card {
+    height: 275px;
+  }
+}
+/* XXLarge Screens */
+@media screen and (min-width: 1400px) {
+  .container {
+    width: calc(1400px - (218px + 4rem));
+  }
+  .reciepts {
+    grid-row: 3/4;
+    grid-column: 7/13;
+  }
+  .balance-overview {
+    grid-row: 7/8;
+    grid-column: 1/13;
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas:
+      "heading heading heading heading heading heading heading heading btn btn btn btn"
+      "overall overall overall overall overall overall overall overall overall overall overall overall"
+      "card1 card1 card1 card1 card1 card1 card2 card2 card2 card2 card2 card2"
+      "card3 card3 card3 card3 card3 card3 card4 card4 card4 card4 card4 card4";
+  }
+  .income-expenses {
+    grid-row: 5/6;
+    grid-column: 8/13;
+  }
+  .acc-summary {
+    grid-row: 6/7;
+    grid-column: 8/13;
+  }
+  .pay-methods {
+    grid-row: 5/7;
+    grid-column: 1/8;
+  }
+  .pay-methods .credit-card .front .card-num {
+    font-size: 1.5rem;
+  }
+  .side-bar {
+    width: 250px;
+    align-items: stretch;
+  }
+  .side-bar .heading .icon {
+    width: 60px;
+    margin-left: 1rem;
+  }
+  .side-bar .heading .text,
+  .side-bar .label {
+    display: block;
+  }
+}

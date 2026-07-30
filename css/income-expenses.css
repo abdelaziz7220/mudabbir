@@ -1,0 +1,87 @@
+.income-expenses {
+  height: 350px;
+  grid-column: 1/13;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    "heading heading heading heading heading heading heading heading heading btn btn btn"
+    "income income income income income income expenses expenses expenses expenses expenses expenses"
+    "week1 week1 week1 week2 week2 week2 week3 week3 week3 week4 week4 week4";
+  row-gap: 2rem;
+}
+.income-expenses .legend-income {
+  grid-area: income;
+}
+.income-expenses .legend-expenses {
+  grid-area: expenses;
+}
+.income-expenses .legend-income,
+.income-expenses .legend-expenses {
+  text-align: center;
+}
+.week {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.income-expenses .week .chart {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  column-gap: 4px;
+}
+.income-expenses .week .chart > div {
+  width: 20px;
+  border-radius: 4px 4px 0 0;
+}
+.income-expenses .week .chart .income {
+  background-color: var(--theme-bg-color);
+}
+.income-expenses .week .chart .expenses {
+  background-color: var(--theme-bg-color);
+}
+.income-expenses .week1 {
+  grid-area: week1;
+}
+.income-expenses .week1 .chart .income {
+  height: 63%;
+}
+.income-expenses .week1 .chart .expenses {
+  height: 38%;
+}
+.income-expenses .week2 {
+  grid-area: week2;
+}
+.income-expenses .week2 .chart .income {
+  height: 58%;
+}
+.income-expenses .week2 .chart .expenses {
+  height: 42%;
+}
+.income-expenses .week3 {
+  grid-area: week3;
+}
+.income-expenses .week3 .chart .income {
+  height: 77%;
+}
+.income-expenses .week3 .chart .expenses {
+  height: 50%;
+}
+.income-expenses .week4 {
+  grid-area: week4;
+}
+.income-expenses .week4 .chart .income {
+  height: 56%;
+}
+.income-expenses .week4 .chart .expenses {
+  height: 34%;
+}
+.color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background-color: var(--theme-bg-color);
+}
